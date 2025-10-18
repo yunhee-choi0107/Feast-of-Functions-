@@ -1,0 +1,49 @@
+# .gitignore for static HTML project
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+pip-wheel-metadata/
+*.egg-info/
+
+# Node
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs and temp
+*.log
+*.tmp
+*.swp
+~$*
+
+# Secrets / local env
+.env
+
+# Large media — DON'T ignore by default; prefer Git LFS (see .gitattributes below)
+# If you prefer to keep media out of git entirely, uncomment the next line:
+# Assets/
+
+# Other
+Thumbs.db
+
+# If you use the PowerShell scripts, you may want to ignore PowerShell history files
+PSReadlineConsoleHost_history.txt
